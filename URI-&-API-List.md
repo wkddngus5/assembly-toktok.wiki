@@ -11,6 +11,9 @@
 |GET|/projets/form||[[https://rest.codes/flat/full/200.svg]]|project form|
 |POST|/projects|{name, email, phone, author_desc, title, subject_list, contents, image}|[[https://rest.codes/flat/full/200.svg]]|projects/preview/{id}|
 |PATCH|/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|projects/{id}|
+|GET|/projets/form/{id}||[[https://rest.codes/flat/full/200.svg]]|project form|
+|GET|/projets/{id}||[[https://rest.codes/flat/full/200.svg]]|project|
+
 
 # API List
 |method|api|body parameters|status code|response data or error_msg|
