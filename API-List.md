@@ -2,7 +2,7 @@
 ## ApiUserController
 |method|api|body parameters|status code|response data or error_msg|
 |---|---|---|---|---|
-|POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/200.svg]]|{email, nickname, profile_img}|
+|POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/201.svg]]|{email, nickname, profile_img}|
 ||||[[https://rest.codes/flat/full/406.svg]]|{msg}|
 
 ## ApiProjectController
