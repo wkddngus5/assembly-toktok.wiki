@@ -7,11 +7,14 @@
 |POST|/users|{email, password, nickname}|[[https://rest.codes/flat/full/200.svg]]|login|
 |GET|/users/auth/facebook||[[https://rest.codes/flat/full/200.svg]]|index|
 |GET|/users/auth/twitter||[[https://rest.codes/flat/full/200.svg]]|index|
-|GET|/users/auth|/kakao|[[https://rest.codes/flat/full/200.svg]]|index|
-
+|GET|/users/auth/kakao||[[https://rest.codes/flat/full/200.svg]]|index|
+|GET|/projets/form||[[https://rest.codes/flat/full/200.svg]]|project form|
+|POST|/projects|{name, email, phone, author_desc, title, subject_list, contents, image}|[[https://rest.codes/flat/full/200.svg]]|{email, nickname, profile_img}|
+|GET|/projects/confirm||projects/{id}|
 
 # API List
 |method|api|body parameters|status code|response data or error_msg|
 |---|---|---|---|---|
 |POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/200.svg]]|{email, nickname, profile_img}|
 ||||[[https://rest.codes/flat/full/406.svg]]|{msg}|
+
