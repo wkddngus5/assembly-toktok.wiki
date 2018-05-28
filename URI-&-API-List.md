@@ -10,7 +10,7 @@
 |GET|/users/auth/kakao||[[https://rest.codes/flat/full/200.svg]]|index|
 |GET|/projets/form||[[https://rest.codes/flat/full/200.svg]]|project form|
 |POST|/projects|{name, email, phone, author_desc, title, subject_list, contents, image}|[[https://rest.codes/flat/full/200.svg]]|{email, nickname, profile_img}|
-|PATCH|/projects/confirm||[[https://rest.codes/flat/full/200.svg]]|projects/{id}|
+|PATCH|/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|projects/{id}|
 
 # API List
 |method|api|body parameters|status code|response data or error_msg|
