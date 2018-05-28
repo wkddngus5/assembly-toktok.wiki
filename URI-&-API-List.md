@@ -9,7 +9,7 @@
 |GET|/users/auth/twitter||[[https://rest.codes/flat/full/200.svg]]|index|
 |GET|/users/auth/kakao||[[https://rest.codes/flat/full/200.svg]]|index|
 |GET|/projets/form||[[https://rest.codes/flat/full/200.svg]]|project form|
-|POST|/projects|{name, email, phone, author_desc, title, subject_list, contents, image}|[[https://rest.codes/flat/full/200.svg]]|{email, nickname, profile_img}|
+|POST|/projects|{name, email, phone, author_desc, title, subject_list, contents, image}|[[https://rest.codes/flat/full/200.svg]]|projects/preview/{id}|
 |PATCH|/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|projects/{id}|
 
 # API List
