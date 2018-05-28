@@ -2,8 +2,12 @@
 ## ApiUserController
 |method|api|body parameters|status code|response data or error_msg|
 |---|---|---|---|---|
+|POST|/users|{email, password, nickname}|[[https://rest.codes/flat/full/201.svg]]|login|
+||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
 |POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/201.svg]]|{email, nickname, profile_img}|
-||||[[https://rest.codes/flat/full/406.svg]]|{msg}|
+||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
+
+
 
 ## ApiProjectController
 |method|api|body parameters|status code|response data or error_msg|
