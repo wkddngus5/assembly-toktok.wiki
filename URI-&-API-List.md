@@ -16,13 +16,3 @@
 |GET|/projets/search/{keyword}||[[https://rest.codes/flat/full/200.svg]]|project list|
 |GET|/projets/sorted/{by}||[[https://rest.codes/flat/full/200.svg]]|[{title, status, count, percentage, img_url}]|
 
-
-
-# API List
-|method|api|body parameters|status code|response data or error_msg|
-|---|---|---|---|---|
-|POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/200.svg]]|{email, nickname, profile_img}|
-||||[[https://rest.codes/flat/full/406.svg]]|{msg}|
-|GET|/projets/sorted?by={by}&number={number}||[[https://rest.codes/flat/full/200.svg]]|[{title, status, count, percentage, img_url}]|
-
-
