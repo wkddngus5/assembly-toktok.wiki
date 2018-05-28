@@ -1,0 +1,17 @@
+# URI List
+|method|uri|body parameters|status code|response page|
+|---|---|---|---|---|
+|GET|/||[[https://rest.codes/flat/full/200.svg]]|index|
+|GET|/users/auth||[[https://rest.codes/flat/full/200.svg]]|login|
+|GET|/users/form||[[https://rest.codes/flat/full/200.svg]]|user_form|
+|POST|/users|{email, password, nickname}|[[https://rest.codes/flat/full/200.svg]]|login|
+|GET|/users/auth/facebook||[[https://rest.codes/flat/full/200.svg]]|index|
+|GET|/users/auth/twitter||[[https://rest.codes/flat/full/200.svg]]|index|
+|GET|/users/auth|/kakao|[[https://rest.codes/flat/full/200.svg]]|index|
+
+
+# API List
+|method|api|body parameters|status code|response data or error_msg|
+|---|---|---|---|---|
+|POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/200.svg]]|{email, nickname, profile_img}|
+||||[[https://rest.codes/flat/full/406.svg]]|{msg}|
