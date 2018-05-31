@@ -23,3 +23,37 @@
 ||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
 |GET|/projects/{id}/{manId}||[[https://rest.codes/flat/full/200.svg]]|{name, words}|
 |POST|/projects/{id}/{manId}|{message}|[[https://rest.codes/flat/full/200.svg]]||
+
+## ApiAdministratorController
+|method|uri|body parameters|status code|response page|
+|---|---|---|---|---|
+프로젝트
+|PUT|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|
+|DELETE|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|
+프로젝트 타임라인
+|POST|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|
+|PUT|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|
+|DELETE|/administrator/projects/{id}/timelines/{id}||[[https://rest.codes/flat/full/200.svg]]|{{id, date, contents, subject}}|
+프로젝트 상임위원회
+|POST|/administrator/projects/{id}/committees|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|
+|PUT|/administrator/projects/{id}/committees|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|
+|DELETE|/administrator/projects/{id}/committees||[[https://rest.codes/flat/full/200.svg]]|{id, name}|
+프로젝트 상임위 의원
+|POST|/administrator/projects/{id}/committees/{id}/assemblyman/{id}|{name, status, comment}|[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|
+|PUT|/administrator/projects/{id}/committees/{id}/assemblyman/{id}|{name, status, comment}|[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|
+|DLETE|/administrator/projects/{id}/committees/{id}/assemblyman/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|
+상임위원회
+|POST|/administrator/committees/{id}|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|
+|PUT|/administrator/committees{id}|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|
+|DELETE|/administrator/committees/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name}|
+의원
+|POST|/administrator/assemblyman/{id}|{name, party, committee, email, profile}|[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|
+|PUT|/administrator/assemblyman/{id}|{name, party, committee, email, profile}|[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|
+|DELETE|/administrator/assemblyman/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|
+캐러셀
+|POST|/administrator/carousel/{id}|{img, url}|[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|
+|PUT|/administrator/carousel/{id}|{img, url}|[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|
+|DELETE|/administrator/carousel/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|
+운영자
+|POST|/administrator/managers|{email}|[[https://rest.codes/flat/full/200.svg]]|{id, email}|
+|DELETE|/administrator/managers||[[https://rest.codes/flat/full/200.svg]]|{id, email}|
