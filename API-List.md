@@ -21,3 +21,5 @@
 |PATCH|/projets/join|{id}|[[https://rest.codes/flat/full/204.svg]]|{status}|
 |GET|/projets/committees?name={committee_name}||[[https://rest.codes/flat/full/200.svg]]|{status}|
 ||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
+|GET|/projects/{id}/{manId}||[[https://rest.codes/flat/full/200.svg]]|{name, words}|
+|POST|/projects/{id}/{manId}|{message}|[[https://rest.codes/flat/full/200.svg]]||
