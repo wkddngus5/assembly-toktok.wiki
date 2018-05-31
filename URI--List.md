@@ -12,6 +12,8 @@
 |GET|/users/auth/facebook||[[https://rest.codes/flat/full/200.svg]]|index|
 |GET|/users/auth/twitter||[[https://rest.codes/flat/full/200.svg]]|index|
 |GET|/users/auth/kakao||[[https://rest.codes/flat/full/200.svg]]|index|
+|GET|/users/myProposals||[[https://rest.codes/flat/full/200.svg]]|myProposals|
+|GET|/users/mySuggestions||[[https://rest.codes/flat/full/200.svg]]|mySuggestions|
 
 ## ProjectController
 |method|uri|body parameters|status code|response page|
