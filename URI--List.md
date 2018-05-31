@@ -23,6 +23,6 @@
 |PATCH|/projects/{id}||[[https://rest.codes/flat/full/204.svg]]|projects/{id}|
 |GET|/projets/form/{id}||[[https://rest.codes/flat/full/200.svg]]|project form|
 |GET|/projets/{id}||[[https://rest.codes/flat/full/200.svg]]|project|
-|GET|/projets/search/{keyword}||[[https://rest.codes/flat/full/200.svg]]|project list|
-|GET|/projets/sorted/{by}||[[https://rest.codes/flat/full/200.svg]]|[{title, status, count, percentage, img_url}]|
+|GET|/projets/search?keyword={keyword}||[[https://rest.codes/flat/full/200.svg]]|project list|
+|GET|/projets/sorted?by={by}||[[https://rest.codes/flat/full/200.svg]]|[{title, status, count, percentage, img_url}]|
 
