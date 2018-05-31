@@ -26,3 +26,25 @@
 |GET|/projets/search?keyword={keyword}||[[https://rest.codes/flat/full/200.svg]]|project list|
 |GET|/projets/sorted?by={by}||[[https://rest.codes/flat/full/200.svg]]|[{title, status, count, percentage, img_url}]|
 
+## AdministratorController
+|method|uri|body parameters|status code|response page|
+|---|---|---|---|---|
+프로젝트
+|GET|/administrator/projects||[[https://rest.codes/flat/full/200.svg]]|adminProjects|
+|GET|/administrator/projects/{id}/form||[[https://rest.codes/flat/full/200.svg]]|adminProjectsForm|
+|GET|/administrator/projects/{id}/mails||[[https://rest.codes/flat/full/200.svg]]|adminProjectsMails|
+|DELETE|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|
+|PUT|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|
+|GET|/administrator/projects/{id}/timelines||[[https://rest.codes/flat/full/200.svg]]|adminTimeline|
+|PUT|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|adminTimeline|
+|DELETE|/administrator/projects/{id}/timelines/{id}||[[https://rest.codes/flat/full/200.svg]]|adminTimeline|
+|GET|/administrator/projects/{id}/committees||[[https://rest.codes/flat/full/200.svg]]|adminCommittees|
+|POST|/administrator/projects/{id}/committees|{name}|[[https://rest.codes/flat/full/200.svg]]|adminCommittees|
+|PUT|/administrator/projects/{id}/committees|{name}|[[https://rest.codes/flat/full/200.svg]]|adminCommittees|
+|DELETE|/administrator/projects/{id}/committees||[[https://rest.codes/flat/full/200.svg]]|adminCommittees|
+|PUT|/administrator/projects/{id}/committees/{id}/assemblyman/{id}|{name, status, comment}|[[https://rest.codes/flat/full/200.svg]]|adminCommittees|
+|DLETE|/administrator/projects/{id}/committees/{id}/assemblyman/{id}||[[https://rest.codes/flat/full/200.svg]]|adminCommittees|
+
+
+
+
