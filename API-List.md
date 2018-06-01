@@ -8,9 +8,7 @@
 ||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
 |POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/201.svg]]|{email, nickname, profile_img}|
 ||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
-|POST|/users/resetPassword|{email}|[[https://rest.codes/flat/full/200.svg]]||
-||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
-|POST|/users/editPassword|{password}|[[https://rest.codes/flat/full/200.svg]]||
+|POST|/users/password|{password}|[[https://rest.codes/flat/full/200.svg]]||
 ||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
 
 
