@@ -8,7 +8,7 @@
 |method|uri|body parameters|status code|response page|
 |---|---|---|---|---|
 |GET|/users/auth||[[https://rest.codes/flat/full/200.svg]]|login|
-|GET|/users/form||[[https://rest.codes/flat/full/200.svg]]|user_form|
+|GET|/users/form||[[https://rest.codes/flat/full/200.svg]]|userForm|
 |GET|/users/auth/facebook||[[https://rest.codes/flat/full/200.svg]]|index|
 |GET|/users/auth/twitter||[[https://rest.codes/flat/full/200.svg]]|index|
 |GET|/users/auth/kakao||[[https://rest.codes/flat/full/200.svg]]|index|
