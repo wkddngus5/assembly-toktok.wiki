@@ -15,6 +15,7 @@
 ## ApiProjectController
 |method|api|body parameters|status code|response data or error_msg|
 |---|---|---|---|---|
+|POST|/projects|{name, email, phone, author_desc, title, category_list, contents, image}|[[https://rest.codes/flat/full/201.svg]]|projects/preview/{id}|
 |GET|/projets/sorted?by={by}&number={number}&category={catrgory}||[[https://rest.codes/flat/full/200.svg]]|[{title, status, count, percentage, img_url}]|
 |PATCH|/projets/join|{id}|[[https://rest.codes/flat/full/204.svg]]|{status}|
 |GET|/projets/committees?name={committee_name}||[[https://rest.codes/flat/full/200.svg]]|[assemblyman]|
@@ -25,7 +26,7 @@
 ## ApiAdminProjectController
 |method|uri|body parameters|status code|response page|
 |---|---|---|---|---|
-|PUT|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|
+|PUT|/administrator/projects/{id}|{name, email, phone, author_desc, title, category_list, contents, image, statusImg}|[[https://rest.codes/flat/full/200.svg]]|adminProjects|
 |DELETE|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|
 |POST|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|
 |PUT|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|
