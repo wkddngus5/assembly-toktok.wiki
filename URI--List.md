@@ -21,7 +21,6 @@
 |method|uri|body parameters|status code|response page|
 |---|---|---|---|---|
 |GET|/projets/form||[[https://rest.codes/flat/full/200.svg]]|projectForm|
-|POST|/projects|{name, email, phone, author_desc, title, category_list, contents, image}|[[https://rest.codes/flat/full/201.svg]]|projects/preview/{id}|
 |PATCH|/projects/{id}||[[https://rest.codes/flat/full/204.svg]]|projects/{id}|
 |GET|/projets/form/{id}||[[https://rest.codes/flat/full/200.svg]]|project form|
 |GET|/projets/{id}||[[https://rest.codes/flat/full/200.svg]]|project|
