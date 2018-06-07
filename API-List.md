@@ -18,7 +18,7 @@
 |method|api|body parameters|status code|response data or error_msg|
 |---|---|---|---|---|
 |POST|/projects|{name, email, phone, author_desc, title, category_list, contents, image}|[[https://rest.codes/flat/full/201.svg]]|projects/preview/{id}|
-|GET|/projets/sorted?by={by}&number={number}&category={catrgory}||[[https://rest.codes/flat/full/200.svg]]|[{title, status, count, percentage, img_url}]|
+|GET|/projets/sorted?by={by}&number={number}&category={catrgory}||[[https://rest.codes/flat/full/200.svg]]|[{id, title, status, count, percentage, img_url}]|
 |PATCH|/projets/join|{id}|[[https://rest.codes/flat/full/204.svg]]|{status}|
 |GET|/projets/committees?name={committee_name}||[[https://rest.codes/flat/full/200.svg]]|[assemblyman]|
 ||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
