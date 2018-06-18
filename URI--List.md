@@ -25,7 +25,7 @@
 |GET|/projets/form/{id}||[[https://rest.codes/flat/full/200.svg]]|project form|
 |GET|/projets/{id}||[[https://rest.codes/flat/full/200.svg]]|project|
 |GET|/projets/search?keyword={keyword}||[[https://rest.codes/flat/full/200.svg]]|project list|
-|GET|/projets/sorted?by={by}||[[https://rest.codes/flat/full/200.svg]]|[{title, status, count, percentage, img_url}]|
+|GET|/projets/sorted?by={by}||[[https://rest.codes/flat/full/200.svg]]|project list|
 
 ## AdministratorController
 |method|uri|body parameters|status code|response page|
