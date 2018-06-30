@@ -1,28 +1,26 @@
 # API List
 ## ApiUserController
-|method|api|body parameters|status code|response data or error_msg|
-|---|---|---|---|---|
-|POST|/users|{email, password, nickname}|[[https://rest.codes/flat/full/201.svg]]|{email, nickname, profile_img}|
-||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
-|POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/201.svg]]|{email, nickname, profile_img}|
-||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
-|PUT|/users||[[https://rest.codes/flat/full/200.svg]]||
-||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
-|POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/201.svg]]|{email, nickname, profile_img}|
-||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
-|POST|/users/password|{password}|[[https://rest.codes/flat/full/200.svg]]||
-||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
+|method|api|body parameters|status code|response data or error_msg|desc|
+|---|---|---|---|---|---|
+|POST|/users|{email, password, nickname}|[[https://rest.codes/flat/full/201.svg]]|{email, nickname, profile_img}|회원가입 기능|
+||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}||
+|POST|/users/auth/email|{email, password}|[[https://rest.codes/flat/full/201.svg]]|{email, nickname, profile_img}|email 로그인 기능|
+||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}||
+|PUT|/users||[[https://rest.codes/flat/full/200.svg]]||회원 정보 수정. 우선순위 낮음|
+||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}||
+|POST|/users/password|{email}|[[https://rest.codes/flat/full/200.svg]]|비밀번호 찾기 기능. 이메일을 입력하면 패스워드 변경 이메일 보내기|
+||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}||
 
 
 ## ApiProjectController
-|method|api|body parameters|status code|response data or error_msg|
-|---|---|---|---|---|
-|POST|/projects|{name, email, phone, author_desc, title, category_list, contents, image}|[[https://rest.codes/flat/full/201.svg]]|projects/preview/{id}|
-|GET|/projects/sorted?by={by}&number={number}&category={catrgory}||[[https://rest.codes/flat/full/200.svg]]|[{id, title, status, count, percentage, img_url}]|
-|PATCH|/projets/join|{id}|[[https://rest.codes/flat/full/204.svg]]|{status}|
-|GET|/projets/committees?name={committee_name}||[[https://rest.codes/flat/full/200.svg]]|[assemblyman]|
-||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}|
-|GET|/projects/{id}/{manId}||[[https://rest.codes/flat/full/200.svg]]|{name, words}|
+|method|api|body parameters|status code|response data or error_msg|desc|
+|---|---|---|---|---|---|
+|POST|/projects|{name, email, phone, author_desc, title, category_list, contents, image}|[[https://rest.codes/flat/full/201.svg]]|projects/preview/{id}|새 제안 작성|
+|GET|/projects/sorted?by={by}&number={number}&category={catrgory}||[[https://rest.codes/flat/full/200.svg]]|[{id, title, status, count, percentage, img_url}]|파라미터 조건에 따라 정렬된 프로젝트 목록 반환|
+|PATCH|/projets/join|{id}|[[https://rest.codes/flat/full/204.svg]]|{status}|회원별로 프로젝트에 참가|
+|GET|/projets/committees?name={committee_name}||[[https://rest.codes/flat/full/200.svg]]|[assemblyman]|해당 제안의 상임위를 요청하면 그 상임위 소속 의원들 목록 반환|
+||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}||
+|GET|/projects/{id}/{manId}||[[https://rest.codes/flat/full/200.svg]]|{name, words}|제안과 의원 id로 요청하면 의원의 이름과 발언 응답|
 |POST|/projects/{id}/{manId}|{message}|[[https://rest.codes/flat/full/200.svg]]||
 
 ## ApiAdminProjectController
