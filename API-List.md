@@ -24,45 +24,46 @@
 |POST|/projects/{id}/{manId}|{message}|[[https://rest.codes/flat/full/200.svg]]||
 
 ## ApiAdminProjectController
-|method|uri|body parameters|status code|response page|
-|---|---|---|---|---|
-|PUT|/administrator/projects/{id}|{name, email, phone, author_desc, title, category_list, contents, image, statusImg}|[[https://rest.codes/flat/full/200.svg]]|adminProjects|
-|DELETE|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|
-|POST|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|
-|PUT|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|
-|DELETE|/administrator/projects/{id}/timelines/{id}||[[https://rest.codes/flat/full/200.svg]]|{{id, date, contents, subject}}|
+|method|uri|body parameters|status code|response page|desc|
+|---|---|---|---|---|---|
+|PUT|/administrator/projects/{id}|{name, email, phone, author_desc, title, category_list, contents, image, statusImg}|[[https://rest.codes/flat/full/200.svg]]|adminProjects|제안 정보 수정|
+|DELETE|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|제안 삭제|
+|POST|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|제안 타임라인 작성|
+|PUT|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|제안 타임라인 수정|
+|DELETE|/administrator/projects/{id}/timelines/{id}||[[https://rest.codes/flat/full/200.svg]]|{{id, date, contents, subject}}|제안 타임라인 삭제|
 프로젝트 상임위원회
-|POST|/administrator/projects/{id}/committees|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|
-|PUT|/administrator/projects/{id}/committees|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|
-|DELETE|/administrator/projects/{id}/committees||[[https://rest.codes/flat/full/200.svg]]|{id, name}|
+|POST|/administrator/projects/{id}/committees|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|프로젝트 상임위 추가|
+|PUT|/administrator/projects/{id}/committees|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|프로젝트 상임위 수정|
+|DELETE|/administrator/projects/{id}/committees||[[https://rest.codes/flat/full/200.svg]]|{id, name}|프로젝트 상임위 삭제|
 프로젝트 상임위 의원
-|POST|/administrator/projects/{id}/committees/{id}/assemblyman/{id}|{name, status, comment}|[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|
-|PUT|/administrator/projects/{id}/committees/{id}/assemblyman/{id}|{name, status, comment}|[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|
-|DLETE|/administrator/projects/{id}/committees/{id}/assemblyman/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|
+|POST|/administrator/projects/{id}/committees/{id}/assemblyman/{id}|{name, status, comment}|[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|상임위 의원 추가|
+|PUT|/administrator/projects/{id}/committees/{id}/assemblyman/{id}|{name, status, comment}|[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|상임위 의원 수정|
+|DLETE|/administrator/projects/{id}/committees/{id}/assemblyman/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name, status, comment}|상임위 의원 삭제|
 
 ## ApiAdminCommitteeController
 |method|uri|body parameters|status code|response page|
 |---|---|---|---|---|
-|POST|/administrator/committees/{id}|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|
-|PUT|/administrator/committees{id}|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|
-|DELETE|/administrator/committees/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name}|
+|POST|/administrator/committees/{id}|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|상임위 추가|
+|PUT|/administrator/committees{id}|{name}|[[https://rest.codes/flat/full/200.svg]]|{id, name}|상임위 수정|
+|DELETE|/administrator/committees/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name}|상임위 삭제|
 
 ## ApiAdminAssemblymanController
+* 전체적으로 관리되는 상임위와 각 프로젝트별로 독립적으로 관리되는 상임위를 구분해야 하는 것에 주의
 |method|uri|body parameters|status code|response page|
 |---|---|---|---|---|
-|POST|/administrator/assemblyman/{id}|{name, party, committee, email, profile}|[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|
-|PUT|/administrator/assemblyman/{id}|{name, party, committee, email, profile}|[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|
-|DELETE|/administrator/assemblyman/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|
+|POST|/administrator/assemblyman/{id}|{name, party, committee, email, profile}|[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|상임위 추가|
+|PUT|/administrator/assemblyman/{id}|{name, party, committee, email, profile}|상임위 수정|[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|
+|DELETE|/administrator/assemblyman/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|상임위 삭제|
 
 ## ApiAdminCarouselController
 |method|uri|body parameters|status code|response page|
 |---|---|---|---|---|
-|POST|/administrator/carousel/{id}|{img, url}|[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|
-|PUT|/administrator/carousel/{id}|{img, url}|[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|
-|DELETE|/administrator/carousel/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|
+|POST|/administrator/carousel/{id}|{img, url}|[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|캐러셀 추가|
+|PUT|/administrator/carousel/{id}|{img, url}|[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|캐러셀 수정|
+|DELETE|/administrator/carousel/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, img, url}|캐러셀 삭제|
 
 ## ApiAdminManagerController
-|method|uri|body parameters|status code|response page|
-|---|---|---|---|---|
-|POST|/administrator/managers|{email}|[[https://rest.codes/flat/full/200.svg]]|{id, email}|
-|DELETE|/administrator/managers||[[https://rest.codes/flat/full/200.svg]]|{id, email}|
+|method|uri|body parameters|status code|response page|desc|
+|---|---|---|---|---|---|
+|POST|/administrator/managers|{email}|[[https://rest.codes/flat/full/200.svg]]|{id, email}|관리자 추가|
+|DELETE|/administrator/managers||[[https://rest.codes/flat/full/200.svg]]|{id, email}|관리자 삭제|
