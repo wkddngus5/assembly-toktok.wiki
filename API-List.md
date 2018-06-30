@@ -48,7 +48,6 @@
 |DELETE|/administrator/committees/{id}||[[https://rest.codes/flat/full/200.svg]]|{id, name}|상임위 삭제|
 
 ## ApiAdminAssemblymanController
-* 전체적으로 관리되는 상임위와 각 프로젝트별로 독립적으로 관리되는 상임위를 구분해야 하는 것에 주의
 |method|uri|body parameters|status code|response page|
 |---|---|---|---|---|
 |POST|/administrator/assemblyman/{id}|{name, party, committee, email, profile}|[[https://rest.codes/flat/full/200.svg]]|{id, name, party, committee, email, profile}|상임위 추가|
