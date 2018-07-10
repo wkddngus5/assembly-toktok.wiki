@@ -15,7 +15,7 @@
 ## ApiProjectController
 |method|api|body parameters|status code|response data or error_msg|desc|
 |---|---|---|---|---|---|
-|POST|/projects|{name, email, phone, author_desc, title, category_list, contents, image}|[[https://rest.codes/flat/full/201.svg]]|projects/preview/{id}|새 제안 작성|
+|POST|/projects|{proposer, proposer_email, proposer_phone, proposer_description, title, category_list, body, image}|[[https://rest.codes/flat/full/201.svg]]|projects/preview/{id}|새 제안 작성|
 |GET|/projects/sorted?by={by}&number={number}&category={catrgory}||[[https://rest.codes/flat/full/200.svg]]|[{id, title, status, count, percentage, img_url}]|파라미터 조건에 따라 정렬된 프로젝트 목록 반환|
 |PATCH|/projets/join|{id}|[[https://rest.codes/flat/full/204.svg]]|{status}|회원별로 프로젝트에 참가|
 |GET|/projets/committees?name={committee_name}||[[https://rest.codes/flat/full/200.svg]]|[assemblyman]|해당 제안의 상임위를 요청하면 그 상임위 소속 의원들 목록 반환|
