@@ -10,6 +10,9 @@
 ||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}||
 |POST|/users/password|{email}|[[https://rest.codes/flat/full/200.svg]]||비밀번호 찾기 기능. 이메일을 입력하면 패스워드 변경 이메일 보내기|
 ||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}||
+|PUT|/users/password|{token, password}|[[https://rest.codes/flat/full/200.svg]]||비밀번호 변경|
+||||[[https://rest.codes/flat/full/406.svg]]|{error_msg}||
+
 
 
 ## ApiProjectController
