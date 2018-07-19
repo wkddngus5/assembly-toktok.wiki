@@ -11,7 +11,7 @@
 |GET|/users/form||[[https://rest.codes/flat/full/200.svg]]|userForm|회원가입 페이지|
 |GET|/users/editForm||[[https://rest.codes/flat/full/200.svg]]|userEditForm|회원정보 수정(우선순위 낮음)|
 |GET|/users/password||[[https://rest.codes/flat/full/200.svg]]|findPassword|비밀번호 찾기|
-|GET|/users/passwordForm||[[https://rest.codes/flat/full/200.svg]]|editPassword|비밀번호 변경|
+|GET|/users/passwordForm?token={token}||[[https://rest.codes/flat/full/200.svg]]|editPassword|비밀번호 변경|
 |GET|/users/auth/facebook||[[https://rest.codes/flat/full/200.svg]]|index|페이스북 로그인|
 |GET|/users/auth/twitter||[[https://rest.codes/flat/full/200.svg]]|index|트위터 로그인|
 |GET|/users/auth/kakao||[[https://rest.codes/flat/full/200.svg]]|index|카카오 로그인|
