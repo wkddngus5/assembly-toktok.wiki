@@ -40,3 +40,4 @@
 |GET|/administrator/assemblyman||[[https://rest.codes/flat/full/200.svg]]|assemblyman|전체 국회의원 목록|
 |GET|/administrator/carousel||[[https://rest.codes/flat/full/200.svg]]|carousel|캐러셀 이미지 목록|
 |GET|/administrator/managers||[[https://rest.codes/flat/full/200.svg]]|managers|관리자 계정 목록|
+|GET|/administrator/messages||[[https://rest.codes/flat/full/200.svg]]|messages|의원 메세지 목록|
