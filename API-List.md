@@ -29,7 +29,7 @@
 ## ApiAdminProjectController
 |method|uri|body parameters|status code|response page|desc|
 |---|---|---|---|---|---|
-|PUT|/administrator/projects/{id}|{name, email, phone, author_desc, title, category_list, contents, image, statusImg}|[[https://rest.codes/flat/full/200.svg]]|adminProjects|제안 정보 수정|
+|PUT|/administrator/projects/{id}|{name, email, phone, author_desc, title, category_list, contents, image, status}|[[https://rest.codes/flat/full/200.svg]]|adminProjects|제안 정보 수정|
 |DELETE|/administrator/projects/{id}||[[https://rest.codes/flat/full/200.svg]]|adminProjects|제안 삭제|
 |POST|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|제안 타임라인 작성|
 |PUT|/administrator/projects/{id}/timelines/{id}|{date, contents, subject}|[[https://rest.codes/flat/full/200.svg]]|{id, date, contents, subject}|제안 타임라인 수정|
